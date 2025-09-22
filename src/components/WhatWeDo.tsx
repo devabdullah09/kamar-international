@@ -44,9 +44,6 @@ export default function WhatWeDo() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-12 sm:mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 sm:mb-6">
-            What We Do?
-          </h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed px-4 mb-6">
             Od ponad 20 lat specjalizujemy się w produkcji i dostarczaniu gotowych wyrobów tekstylnych, które trafiają zarówno do polskich odbiorców, jak i do największych sieci handlowych w Europie Zachodniej.
           </p>
@@ -62,7 +59,7 @@ export default function WhatWeDo() {
               key={index}
               className="bg-white rounded-xl p-6 sm:p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 group"
             >
-              <div className="text-logo-coral mb-4 sm:mb-6 group-hover:text-logo-coral-dark transition-colors duration-200">
+              <div className="text-logo-coral mb-4 sm:mb-6 group-hover:text-logo-coral-dark transition-colors duration-200 flex justify-center">
                 {service.icon}
               </div>
               <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-3 sm:mb-4">

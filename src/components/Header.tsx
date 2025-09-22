@@ -28,25 +28,25 @@ export default function Header() {
               href="/" 
               className="text-gray-700 hover:text-gray-900 font-medium transition-colors duration-200"
             >
-              Home
+              Strona Główna
             </Link>
             <Link 
               href="/services" 
               className="text-gray-700 hover:text-gray-900 font-medium transition-colors duration-200"
             >
-              Services
+              Produkty
             </Link>
             <Link 
               href="/contact" 
               className="text-gray-700 hover:text-gray-900 font-medium transition-colors duration-200"
             >
-              Contact
+              Kontakt
             </Link>
             <Link 
               href="/location" 
               className="text-gray-700 hover:text-gray-900 font-medium transition-colors duration-200"
             >
-              Location
+              Jak dojechać
             </Link>
           </nav>
 
@@ -74,28 +74,28 @@ export default function Header() {
                 className="text-gray-700 hover:text-gray-900 font-medium transition-colors duration-200"
                 onClick={() => setIsMenuOpen(false)}
               >
-                Home
+                Strona Główna
               </Link>
               <Link 
                 href="/services" 
                 className="text-gray-700 hover:text-gray-900 font-medium transition-colors duration-200"
                 onClick={() => setIsMenuOpen(false)}
               >
-                Services
+                Produkty
               </Link>
               <Link 
                 href="/contact" 
                 className="text-gray-700 hover:text-gray-900 font-medium transition-colors duration-200"
                 onClick={() => setIsMenuOpen(false)}
               >
-                Contact
+                Kontakt
               </Link>
               <Link 
                 href="/location" 
                 className="text-gray-700 hover:text-gray-900 font-medium transition-colors duration-200"
                 onClick={() => setIsMenuOpen(false)}
               >
-                Location
+                Jak dojechać
               </Link>
             </nav>
           </div>

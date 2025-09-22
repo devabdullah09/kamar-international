@@ -54,10 +54,10 @@ export default function Contact() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12 sm:mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-              Get in Touch
+              Bądź z nami w kontakcie
             </h2>
             <p className="text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto">
-              Reach out to us through any of the channels below. Our team will respond promptly to discuss your needs.
+              Skontaktuj się z nami, specjaliści z działów poniżej chętnie odpowiedzą na wszystkie pytania.
             </p>
           </div>
 

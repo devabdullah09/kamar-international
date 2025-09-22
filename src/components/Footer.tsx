@@ -7,40 +7,10 @@ export default function Footer() {
     <footer className="bg-gray-900 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          {/* Quick Links */}
+          {/* Quick Links with Social Icons Above - Left */}
           <div>
-            <h4 className="text-base sm:text-lg font-semibold mb-3 sm:mb-4">Quick Links</h4>
-            <ul className="space-y-2 sm:space-y-3">
-              <li>
-                <Link href="/" className="text-gray-300 hover:text-white transition-colors duration-200 text-sm sm:text-base">
-                  Home
-                </Link>
-              </li>
-              <li>
-                <Link href="/services" className="text-gray-300 hover:text-white transition-colors duration-200 text-sm sm:text-base">
-                  Services
-                </Link>
-              </li>
-              <li>
-                <Link href="/contact" className="text-gray-300 hover:text-white transition-colors duration-200 text-sm sm:text-base">
-                  Contact
-                </Link>
-              </li>
-              <li>
-                <Link href="/location" className="text-gray-300 hover:text-white transition-colors duration-200 text-sm sm:text-base">
-                  Location
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          {/* Company Info */}
-          <div>
-            <h3 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Kamar International</h3>
-            <p className="text-gray-300 mb-3 sm:mb-4 leading-relaxed text-sm sm:text-base">
-              Quality textile manufacturing with passion and commitment since 2000.
-            </p>
-            <div className="flex space-x-4">
+            {/* Social Media Icons */}
+            <div className="flex space-x-4 mb-4 sm:mb-6">
               <a 
                 href="#" 
                 className="text-gray-400 hover:text-white transition-colors duration-200"
@@ -61,26 +31,58 @@ export default function Footer() {
                 </svg>
               </a>
             </div>
+            
+            <h4 className="text-base sm:text-lg font-semibold mb-3 sm:mb-4">Quick Links</h4>
+            <ul className="space-y-2 sm:space-y-3">
+              <li>
+                <Link href="/" className="text-gray-300 hover:text-white transition-colors duration-200 text-sm sm:text-base">
+                  Strona Główna
+                </Link>
+              </li>
+              <li>
+                <Link href="/services" className="text-gray-300 hover:text-white transition-colors duration-200 text-sm sm:text-base">
+                  Produkty
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact" className="text-gray-300 hover:text-white transition-colors duration-200 text-sm sm:text-base">
+                  Kontakt
+                </Link>
+              </li>
+              <li>
+                <Link href="/location" className="text-gray-300 hover:text-white transition-colors duration-200 text-sm sm:text-base">
+                  Jak dojechać
+                </Link>
+              </li>
+            </ul>
           </div>
 
-          {/* Contact Info */}
+          {/* Company Info - Center */}
           <div>
+            <h3 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Kamar International</h3>
+            <p className="text-gray-300 mb-3 sm:mb-4 leading-relaxed text-sm sm:text-base">
+              Quality textile manufacturing with passion and commitment since 2000.
+            </p>
+          </div>
+
+          {/* Contact Info - Right */}
+          <div className="text-right sm:text-left lg:text-right">
             <h4 className="text-base sm:text-lg font-semibold mb-3 sm:mb-4">Contact Info</h4>
             <ul className="space-y-2 sm:space-y-3 text-gray-300">
-              <li className="flex items-start">
+              <li className="flex items-start justify-end sm:justify-start lg:justify-end">
                 <svg className="h-4 w-4 sm:h-5 sm:w-5 mt-0.5 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                 </svg>
                 <span className="text-xs sm:text-sm">Młynów 22<br />57-300 Kłodzko, Poland</span>
               </li>
-              <li className="flex items-center">
+              <li className="flex items-center justify-end sm:justify-start lg:justify-end">
                 <svg className="h-4 w-4 sm:h-5 sm:w-5 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>
                 <span className="text-xs sm:text-sm">+48 509 696 181</span>
               </li>
-              <li className="flex items-center">
+              <li className="flex items-center justify-end sm:justify-start lg:justify-end">
                 <svg className="h-4 w-4 sm:h-5 sm:w-5 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
@@ -95,14 +97,7 @@ export default function Footer() {
           <p className="text-gray-400 text-xs sm:text-sm text-center sm:text-left">
             © {currentYear} Kamar International. All rights reserved.
           </p>
-          <div className="flex space-x-4 sm:space-x-6 mt-3 sm:mt-0">
-            <Link href="#" className="text-gray-400 hover:text-white text-xs sm:text-sm transition-colors duration-200">
-              Privacy Policy
-            </Link>
-            <Link href="#" className="text-gray-400 hover:text-white text-xs sm:text-sm transition-colors duration-200">
-              Terms of Service
-            </Link>
-          </div>
+         
         </div>
       </div>
     </footer>
