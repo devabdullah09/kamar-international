@@ -99,6 +99,21 @@ export default function Footer() {
           </p>
          
         </div>
+
+        {/* Designer Credit */}
+        <div className="border-t border-gray-800 pt-4 pb-2 text-center">
+          <p className="text-gray-500 text-xs">
+            Designed by{' '}
+            <a 
+              href="https://www.abdullahshafiq.com" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="underline"
+            >
+              Abdullah
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   );
