@@ -61,13 +61,14 @@ export default function Footer() {
           <div>
             <h3 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Kamar International</h3>
             <p className="text-gray-300 mb-3 sm:mb-4 leading-relaxed text-sm sm:text-base">
-              Quality textile manufacturing with passion and commitment since 2000.
+            Produkujemy tekstylia najwyższej jakości z pasją i zaangażowaniem od 2000 roku.
             </p>
           </div>
 
           {/* Contact Info - Right */}
           <div className="text-right sm:text-left lg:text-right">
-            <h4 className="text-base sm:text-lg font-semibold mb-3 sm:mb-4">Contact Info</h4>
+            <h4 className="text-base sm:text-lg font-semibold mb-3 sm:mb-4">
+            Dane kontaktowe</h4>
             <ul className="space-y-2 sm:space-y-3 text-gray-300">
               <li className="flex items-start justify-end sm:justify-start lg:justify-end">
                 <svg className="h-4 w-4 sm:h-5 sm:w-5 mt-0.5 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">

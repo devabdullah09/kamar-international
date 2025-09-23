@@ -7,7 +7,7 @@ export default function WhatWeDo() {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 5a2 2 0 012-2h4a2 2 0 012 2v2H8V5z" />
         </svg>
       ),
-      title: "Kołdry i poduszki",
+      title: "Kołdry i\npoduszki",
       description: "Projektowanie i produkcja kołder oraz poduszek – tworzonych z myślą o komforcie snu i wysokiej trwałości."
     },
     {
@@ -16,7 +16,7 @@ export default function WhatWeDo() {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4 4 4 0 004-4V5z" />
         </svg>
       ),
-      title: "Poduszki dekoracyjne",
+      title: "Poduszki\ndekoracyjne",
       description: "Nadające wnętrzom elegancji i nowoczesnego charakteru, łączące styl z komfortem."
     },
     {
@@ -25,7 +25,7 @@ export default function WhatWeDo() {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
         </svg>
       ),
-      title: "Tekstylia ogrodowe",
+      title: "Tekstylia\nogrodowe",
       description: "Odporne na warunki atmosferyczne, zapewniające wygodę i estetykę przestrzeni zewnętrznych."
     },
     {
@@ -34,7 +34,7 @@ export default function WhatWeDo() {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
         </svg>
       ),
-      title: "Produkty dla zwierząt",
+      title: "Produkty dla\nzwierząt",
       description: "Bezpieczne, funkcjonalne i wytrzymałe produkty tekstylne, dostosowane do potrzeb pupili."
     }
   ];
@@ -62,10 +62,10 @@ export default function WhatWeDo() {
               <div className="text-logo-coral mb-4 sm:mb-6 group-hover:text-logo-coral-dark transition-colors duration-200 flex justify-center">
                 {service.icon}
               </div>
-              <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-3 sm:mb-4">
+              <h3 className="text-xl sm:text-2xl font-semibold text-gray-900 mb-3 sm:mb-4 text-center font-sans tracking-tight whitespace-pre-line">
                 {service.title}
               </h3>
-              <p className="text-gray-600 leading-relaxed text-sm sm:text-base">
+              <p className="text-gray-600 leading-relaxed text-sm sm:text-base text-center font-sans">
                 {service.description}
               </p>
             </div>

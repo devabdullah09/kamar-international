@@ -31,8 +31,8 @@ export default function HeroSection() {
             <span className="block text-logo-coral-light">Matter</span>
           </h1>
           <p className="text-lg sm:text-xl lg:text-2xl text-white/90 mb-6 sm:mb-8 leading-relaxed max-w-3xl mx-auto px-4">
-            Empowering global connections through innovative solutions and 
-            exceptional service that transforms visions into reality.
+          Tworzymy globalne połączenia, oferując innowacyjne rozwiązania
+          i wyjątkowe obsługi, które zamieniają wizje w rzeczywistość
           </p>
          
         </div>
